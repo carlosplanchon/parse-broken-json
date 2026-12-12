@@ -6,7 +6,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/parse-broken-json.svg)](https://pypi.org/project/parse-broken-json/)
 [![Python versions](https://img.shields.io/pypi/pyversions/parse-broken-json.svg)](https://pypi.org/project/parse-broken-json/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/carlosplanchon/parse-broken-json)
+[![DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0394de.svg?labelColor=1e1b1b)](https://deepwiki.com/carlosplanchon/parse-broken-json)
 
 Parse broken or truncated JSON, as produced by LLMs, recovering as much as possible.
 
