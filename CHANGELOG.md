@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.2 - 2026-12-18
+
+Documentation only; no code changes. The DeepWiki badge in the README is now
+drawn by Shields.io, since GitHub stopped showing the one deepwiki.com serves,
+and this release puts it on the PyPI page too.
+
 ## 0.4.1 - 2026-11-26
 
 ### Added
