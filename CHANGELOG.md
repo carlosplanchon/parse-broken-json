@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.2 - 2026-12-18
+## 0.4.2 - 2026-12-19
 
 Documentation only; no code changes. The DeepWiki badge in the README is now
 drawn by Shields.io, since GitHub stopped showing the one deepwiki.com serves,
